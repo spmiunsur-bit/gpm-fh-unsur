@@ -1,0 +1,11 @@
+{
+  "name": "gpm-fh-unsur",
+  "version": "1.0.0",
+  "private": true,
+  "description": "Situs Gugus Penjaminan Mutu Fakultas Hukum Universitas Suryakancana",
+  "type": "module",
+  "engines": { "node": ">=20" },
+  "dependencies": {
+    "@netlify/blobs": "^8.1.0"
+  }
+}
